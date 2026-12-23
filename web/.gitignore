@@ -1,0 +1,7 @@
+node_modules/
+.next/
+data/pgdata/
+data/pgdata-init-failed/
+*.tsbuildinfo
+next-env.d.ts
+AGENTS.md
